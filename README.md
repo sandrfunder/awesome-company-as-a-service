@@ -55,6 +55,7 @@ Platforms, programs, and legal frameworks that support business creation, innova
 ## Invoicing
 Tools to create, send, and manage invoices, track payments, and simplify financial operations.
 
+- [Doc Tool Shed](https://doctoolshed.com/invoice/) - Creates an itemized invoice in a browser and exports it as a PDF or editable Word file.
 - [Dolibarr](https://www.dolibarr.org/) - Open-source ERP and CRM with invoicing, accounting, and business management modules.
 - [Invoice Ninja](https://invoiceninja.com/) - Open-source invoicing, payments, and expense management for freelancers and small businesses.
 - [Midday](https://midday.ai/) - Invoicing, time tracking, and cash-flow reporting for freelancers and small teams.
